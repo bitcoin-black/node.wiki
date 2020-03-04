@@ -10,7 +10,6 @@ Below are the instructions to set up the node for betanet and mainnet.
 
 **1. SSH login to the server.**
 - `sudo apt-get update`
-- `sudo install nginx` ( Only if you want to host it on qualified DNS or domain )
 
 **2. Uploading the binary using FTP or SFTP**
 - Create a directory for Node: 
@@ -37,3 +36,38 @@ Copy the configuration and paste it to respective files:
 - Betanet: https://pastebin.com/jgj8Y644
 
 **5. Creating Node Service:**
+- `sudo nano /etc/systemd/system/btcb.service`
+
+> [Unit]<br />
+> Description=BTCB Node<br />
+> Before=multi-user.target<br />
+> StartLimitIntervalSec=0<br />
+> <br />
+> [Service]<br />
+> Type=simple<br />
+> Restart=always<br />
+> RestartSec=1<br />
+> User=root<br />
+> ExecStart=/root/Node/btcb_node run --daemon<br />
+> ExecReload=/bin/kill -HUP $MAINPID<br />
+> KillMode=process<br />
+> RestartPreventExitStatus=255<br />
+> StandardOutput=syslog<br />
+> StandardError=syslog<br />
+> <br />
+> [Install]<br />
+> WantedBy=multi-user.target<br />
+
+**6. Running the Node**
+
+- `sudo systemctl daemon-reload`
+- `sudo systemctl enable btcb.service`
+- `sudo systemctl start btcb.service`
+- `sudo systemctl status btcb.service`
+
+**7. Testing**
+Your node is running on 
+- Betanet: <public-IP>:35000 
+- Mainnet: <public-IP>:9075
+
+You may try RPC calls using Postman.
