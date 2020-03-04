@@ -16,7 +16,7 @@ Below are the instructions to set up the node for betanet and mainnet.
 - Create a directory for Node: 
 - `mkdir Node`
 - `cd Node`
-- Upload the binary to Node directory using FTP access (You may use FileZilla for Windows or CyberDuck for MacOS)
+- Upload 2 binaries (btcb_node & btcb_rpc) to Node directory using FTP access (You may use FileZilla for Windows or CyberDuck for MacOS)
 
 **3. Creating App Directory**
 - `cd ..`
@@ -29,3 +29,4 @@ Below are the instructions to set up the node for betanet and mainnet.
 
 Copy below configuration and paste it to respective files:
 - **config-node.toml**
+
