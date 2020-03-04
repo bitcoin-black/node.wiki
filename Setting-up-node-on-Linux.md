@@ -1,4 +1,4 @@
-# Setting up node on Linux machine
+# Setting up node on Linux (Ubuntu 18)
 
 Below are the instructions to set up the node for betanet and mainnet.
 
@@ -65,7 +65,7 @@ Copy the configuration and paste it to respective files:
 - `sudo systemctl start btcb.service`
 - `sudo systemctl status btcb.service`
 
-**7. Testing**
+**7. Testing**<br />
 Your node is running on 
 - Betanet: <public-IP>:35000 
 - Mainnet: <public-IP>:9075
