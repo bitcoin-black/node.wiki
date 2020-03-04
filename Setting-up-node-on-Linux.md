@@ -27,6 +27,13 @@ Below are the instructions to set up the node for betanet and mainnet.
 - `nano config-node.toml`
 - `nano config-rpc.toml`
 
-Copy below configuration and paste it to respective files:
+Copy the configuration and paste it to respective files:
 - **config-node.toml**
+- Mainnet: https://pastebin.com/YffxY7Yx
+- Betanet: https://pastebin.com/p5xzAT5v
 
+- **config-rpc.toml**
+- Mainnet: https://pastebin.com/jWsZK7kR
+- Betanet: https://pastebin.com/jgj8Y644
+
+**5. Creating Node Service:**
